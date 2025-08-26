@@ -1,0 +1,13 @@
+.star-rating {
+  display: flex;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.star-rating .active {
+  color: gold;
+}
+
+.star-rating .inactive {
+  color: #ccc;
+}
